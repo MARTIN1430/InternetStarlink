@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta de Wi-Fi Starlink Por Tiempo</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            color: #fff;
+        }
+
+        /* Contenedor del Login */
+        .login-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            width: 350px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            width: 80px;
+            margin-bottom: 1rem;
+        }
+
+        h2 { margin-bottom: 0.5rem; }
+        p { font-size: 0.9rem; margin-bottom: 1.5rem; opacity: 0.8; }
+
+        /* Formulario */
+        .input-group {
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        label { display: block; font-size: 0.8rem; margin-bottom: 5px; }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        input::placeholder { color: #ddd; }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #00d2ff;
+            background: linear-gradient(to right, #3a7bd5, #00d2ff);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+            margin-top: 10px;
+        }
+
+        button:hover { transform: scale(1.02); }
+
+        .footer-text {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <!-- Reemplaza 'logo.png' con tu imagen real -->
+        <!-- <img src="https://cdn-icons-png.flaticon.com" alt="Logo WiFi" class="logo"> -->
+
+        <img src="imagenstarlink.png" alt="Logo WiFi" class="logo">
+
+        <h2>Venta de Wi-Fi Starlink Por Tiempo</h2>
+        <p>¡Navega a máxima velocidad por el tiempo que necesites!</p>
+        <p>1 HORA $10, 2 HORAS $25, 12 HORAS $35, 1 MES $300</p>
+
+
+        <form>
+            <div class="input-group">
+                <label>Usuario / PIN</label>
+                <input type="text" placeholder="Ingresa tu código" required>
+            </div>
+            
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit">CONECTARSE</button>
+        </form>
+
+        <div class="footer-text">
+            ¿No tienes un ticket? <br>
+            <strong>Adquiérelo con el Ingeniero Martin.</strong>
+        </div>
+    </div>
+
+</body>
+</html>
